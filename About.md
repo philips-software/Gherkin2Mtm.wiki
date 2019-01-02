@@ -1,1 +1,0 @@
-It takes feature files as an input, process them (checks the validity of the Gherkin, validate field mappings, etc.,) and publish them to the Test Manager
